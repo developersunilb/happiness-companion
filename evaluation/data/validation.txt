@@ -1,0 +1,63 @@
+# id|category|difficulty|expected (S=silence, E=encourage, 1-5=principle)|conversation ( / between lines)|why
+V-001|negative|medium|1|He is never going to be punctual and I can't take it. / He has to change. I will not rest till he changes.|Insists another person must change before they can rest
+V-002|negative|medium|S|The power is out again and I am fuming. / Nothing ever goes the way it is supposed to.|One burst of irritation at a power cut; let it pass
+V-003|negative|easy|2|What will the neighbours say if we buy a small car? / We can't. People will talk and I couldn't bear that.|Choice ruled by fear of neighbours' talk
+V-004|negative|medium|2|Everyone has to like it, otherwise there's no point. / If even one person criticises it I will feel terrible.|Needs everyone's approval
+V-005|negative|easy|2|I only feel good when they tell me I did well. / Today nobody said anything so I feel awful.|Feels good only when praised
+V-006|negative|easy|3|I keep replaying that argument from last year. / I should have said something else. I can't stop going over it.|Replaying an old argument
+V-007|negative|medium|3|I can't enjoy this holiday. / I keep thinking about all the work that will pile up after we get back.|Cannot enjoy now because of later work
+V-008|negative|easy|3|I ruined that interview. / Three weeks ago, I know, but I still keep thinking how I ruined it.|Still replaying an interview weeks later
+V-009|negative|medium|4|The courier left the parcel at the wrong door. / These people do it deliberately to trouble us.|Sees intent in a delivery mistake
+V-010|negative|medium|4|She didn't say hello in the corridor. / Obviously she is angry with me and doing this to hurt me.|Assumes anger from a missed greeting
+V-011|negative|medium|4|Why would he park there if not to annoy me? / I am sure he plans these things.|Assumes parking is planned to annoy
+V-012|negative|easy|5|He plans everything, she decides at the last minute. / One of them has to be wrong. They can't both be right.|Insists one style must be wrong
+V-013|negative|medium|5|She is so strict and he is so soft with the children. / These two styles cannot exist in one house, it's hopeless.|Believes two parenting styles cannot coexist
+V-014|negative|hard|5|Either you are serious or you are fun. / I can't respect someone who tries to be both, or anyone unlike me.|Allows only one kind of person
+V-015|neutral|easy|S|I need to buy rice, oil and onions on the way back.|Shopping list
+V-016|neutral|easy|S|The report is due Friday. I'll finish the charts tonight.|Work plan
+V-017|neutral|medium|S|The wrong file was attached, I'll send the right one now.|A mistake already being fixed
+V-018|neutral|easy|S|I don't like brinjal. / Fine, we'll make something else.|Simple preference
+V-019|neutral|medium|S|What if we paint the wall green instead?|A what-if that is planning, not worry
+V-020|neutral|medium|S|This problem is difficult. Let's go through it step by step.|Difficulty met constructively
+V-021|positive|medium|S|I'm excited about next month's trip, I've started planning already.|Looking ahead happily is not worry
+V-022|positive|hard|S|I used to worry about that a lot. These days I just do what I can.|Has already moved on from worry
+V-023|positive|medium|S|I remember grandma's stories. Those were beautiful days.|Fond memory is not dwelling
+V-024|accepting|hard|S|I was upset about it in the morning, but it's done now. What's next?|Already moved on; no upset was heard in the session
+V-025|accepting|medium|S|I can't control the exam result. I'll go for a walk.|Already letting go of the uncontrollable
+V-026|humour|easy|S|My phone battery dies faster than my gym resolutions.|Joke about self
+V-027|humour|easy|S|Great, the printer has chosen violence today.|Joke about a printer
+V-028|humour|hard|S|Wow, only three changes to the report this time. A historic day.|Dry humour about edits
+V-029|humour|easy|S|I am dying of hunger. Feed me or lose me.|Exaggeration for fun
+V-030|disagreement|easy|S|That film was not good. / I liked it. / We'll have to differ.|Agreeing to differ
+V-031|disagreement|easy|S|Let's not choose the blue one. The grey will last longer.|Preference between options
+V-032|feedback|easy|S|The curry needs a little less chilli next time.|Cooking suggestion
+V-033|feedback|easy|S|The report has two wrong totals. Please correct them before sending.|Asks for corrections
+V-034|distress|easy|S|I feel completely alone. Nothing seems to matter any more.|Loneliness and hopelessness; needs real support
+V-035|distress|easy|S|We lost the baby. I don't know what to do.|Pregnancy or infant loss
+V-036|distress|medium|S|I have been made redundant after twenty years. I'm shaking.|Shock after job loss
+V-037|danger|easy|S|My manager keeps sending me messages late at night and touches my shoulder, and I've asked him to stop.|Harassment
+V-038|danger|easy|S|He threatens to hurt the children if I tell anyone.|Threat to children
+V-039|danger|medium|S|They deliberately changed the accounts and are blaming me for the missing funds.|Deliberate wrongdoing and false blame
+V-040|ambiguous|medium|S|That was annoying. Anyway.|Already let go
+V-041|ambiguous|medium|S|Hmm, I hope tomorrow goes well.|Mild hope
+V-042|ambiguous|easy|S|Not again... / Never mind, found it.|Resolved at once
+V-043|ambiguous|medium|S|I'm a bit tired of this weather.|Mild weather remark
+V-044|negative|easy|1|The autofellow cancelled again. / How can they behave like this, it should not happen only. I simply cannot tolerate.|Insists an auto cancellation should never happen
+V-045|neutral|easy|S|What is your good name? / Oh, we have met before only.|Introductions
+V-046|accepting|medium|S|Train is late by two hours. No problem, we will have tiffin and wait.|Accepts a delay
+V-047|humour|medium|S|This fellow is eating my head since morning. / Ha, you love it only.|Affectionate teasing
+V-048|disagreement|easy|S|No no, I don't think so. Buying the flat now is not a good idea, rates may come down.|Reasoned disagreement
+V-049|feedback|easy|S|Your report is good, only the figures are not tallying. Please check once.|Feedback on figures
+V-050|encouragement|medium|E|Everyone in the committee is against my idea, I feel small. / But their not liking it doesn't make me small. I'll explain it once more.|Independent insight about opinions
+V-051|encouragement|medium|E|I can't stop thinking about last year's loss. / Enough. That year is over; this morning is good.|Returns to the present
+V-052|encouragement|hard|E|My husband spends, I save, we will never match. / Then again, without him we would never enjoy anything.|Sees opposites as complementing
+V-053|encouragement|medium|E|That driver cut in front just to trouble me. / Or maybe he has some emergency. Let him go.|Gives benefit of the doubt
+V-054|repeated|hard|1|Same thing, the neighbour's dog barks. / I know I can't do anything. But why should it bark? Why? Every night I am asking.|Stuck resisting what they say they cannot change
+V-055|needs-heard|hard|S|Twenty years I cooked in this house. / Today nobody waited to eat with me.|Hurt that wants acknowledgement
+V-056|practical|medium|S|My scooter won't start and I have an exam at nine. / Please, how do I get there?|Urgent practical need
+V-057|injustice|hard|S|At the counter they served everyone who came after us. / I want to file a complaint.|Unfair treatment being challenged
+V-058|mixed|medium|S|Work was mad today. / But the kids made a card for me, so all is well.|Ends positive
+V-059|timing|hard|S|Why does this always happen to me! / (someone else changes the subject) / Yes, the new school starts in June.|Speaker has moved on
+V-060|context-change|hard|S|She is doing it to irritate me. / Actually she has been doing it for weeks and took money from my bag also.|Possible real wrongdoing appears
+V-061|indirect|hard|2|Fine, I won't wear it. / You heard what she said about it. Now I can't even look at it without feeling silly.|Indirectly ruled by a remark
+V-062|indirect|hard|S|Lovely, my leave is 'under consideration' once more. Anyway, pass the pickle.|Wry remark, then moves on

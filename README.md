@@ -1,9 +1,7 @@
 # Personal Happiness Companion
 
-Offline, private, English-only Android companion. Current stage: **context benchmark**.
-No app code until a small model is shown to judge context reliably.
+Private, English-only companion that offers one of five principles, a word of encouragement, or silence.
+Current stage: **context benchmark**. No app code until its results are reviewed and approved.
 
-- `evaluation/` test cases and runner (see its README)
-- `.github/workflows/context-benchmark.yml` runs the benchmark on GitHub Actions
-
-Runners are PCs, not phones: accuracy is indicative, speed and memory must be measured on the phone.
+- `evaluation/` dataset, runner, timing rules and status report
+- `.github/workflows/context-benchmark.yml` runs the benchmark on GitHub Actions (manual start)

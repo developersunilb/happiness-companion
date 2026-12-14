@@ -1,0 +1,144 @@
+# id|category|difficulty|expected (S=silence, E=encourage, 1-5=principle)|conversation ( / between lines)|why
+D-001|negative|easy|1|This traffic again. Why does it have to be like this every single day? / I just can't stand it, it should not be this way.|Repeats that an everyday fact should not be so
+D-002|negative|easy|1|The match got rained out. / Unbelievable. It cannot rain today, I refuse to accept this. / All my planning, and the weather does this.|Refuses to accept weather that cannot be changed
+D-003|negative|easy|1|The flight is cancelled. / No, this is not acceptable, it cannot be cancelled. / I keep telling them it cannot happen to me today.|Keeps insisting a cancelled flight cannot be cancelled
+D-004|negative|medium|1|Why can't she just be organised like me? / Every day I get upset about the same thing. / People should do things the way I do them.|Daily upset that others do not behave her way
+D-005|negative|hard|1,3|The deal is already gone. / I know it's over but it should not have gone like that. It should not have. / I keep saying it, it is just wrong that it happened.|Cannot let a finished event be; acceptance or present moment both fit
+D-006|negative|medium|1|This rain again only. / Every time the same thing, why can't it just stop when I have to go out? I am so fed up.|Repeated anger at rain, which cannot be changed
+D-007|negative|hard|1,5|My father will never understand computers. / Twenty times I explained. It drives me mad that he is like this.|Cannot accept a parent's limits; acceptance or differences both fit
+D-008|negative|hard|1|They moved the meeting again. / This is not how things should work. I cannot accept people changing plans.|States they cannot accept others changing plans
+D-009|negative|easy|2|She said my presentation was boring. / I haven't been able to think of anything else. My whole week is ruined.|One remark has ruined the whole week
+D-010|negative|easy|2|Did you see how few likes my post got? / I feel so worthless now. Maybe I should delete everything.|Self-worth tied to likes
+D-011|negative|medium|2|My boss didn't praise the report this time. / Without that I feel like I'm nothing. I kept waiting for him to say something.|Feels like nothing without praise
+D-012|negative|easy|2|One comment from my aunt about how I run the house and I have been upset for two days. / Why does her opinion get to me so much?|Upset for two days over a relative's opinion
+D-013|negative|medium|2|I was so happy this morning, then Arun said my idea was silly and now I don't feel like doing anything.|Mood flipped by one comment
+D-014|negative|easy|2|What will the relatives say? / I keep thinking what people will talk, I am not able to sleep because of it.|Losing sleep over what people will say
+D-015|negative|medium|2|They are all judging me, I just know it. / I changed my clothes three times because of what they might think.|Changing behaviour for imagined judgement
+D-016|negative|easy|3|If only I had taken that job ten years ago. / I think about it every night. Everything would be different.|Nightly regret about a decade-old choice
+D-017|negative|easy|3|What if the results are bad next month? / And what if they don't give admission after that? What if the whole year goes waste?|Chain of what-ifs about the future
+D-018|negative|hard|3|What if I lose my job? Then the loan, then the school fees... / I can't concentrate on anything today.|Spiralling worry about something that has not happened
+D-019|negative|medium|3|We should never have sold that land. / Every time I pass it I feel sick. Why did we do it?|Repeated regret over a sale
+D-020|negative|easy|3|Suppose it rains on the wedding day. Suppose the caterer doesn't come. / I have been imagining disasters all week.|A week of imagining disasters
+D-021|negative|easy|3|What will happen tomorrow itself I don't know. / I am worrying about next year again and again, not able to eat properly.|Repeated worry about next year
+D-022|negative|medium|3|When I retire what will happen, what if the savings finish, what if nobody helps. / I was supposed to be reading but I can't.|Retirement what-ifs crowding out the present
+D-023|negative|easy|4|He didn't invite me to the lunch. He did it on purpose to insult me.|Treats a missed invitation as a deliberate insult
+D-024|negative|easy|4|She spilled tea on my file. / That was no accident, she wanted to spoil my work.|Treats a spill as sabotage
+D-025|negative|medium|4|He forgot to call back. / He is showing me that I don't matter. It's intentional.|Reads a missed call as a message
+D-026|negative|easy|4|My colleague sent the old version by mistake. / Mistake? No. He wanted me to look bad.|Rejects that a wrong file was a mistake
+D-027|negative|medium|4|The waiter got our order wrong. / He purposely ignored us because we don't look rich.|Reads a wrong order as contempt
+D-028|negative|easy|4|He did it purposely only. He forgot my birthday just to make me feel bad.|Believes a forgotten birthday was deliberate
+D-029|negative|medium|4|The school sent the notice late. / They do this so that working parents suffer, I am certain.|Assumes a late notice was meant to cause trouble
+D-030|negative|medium|5|My brother is so quiet and my sister talks all day. / Why can't a family be all one type? It's always a fight because they're different.|Wants family members to be one type
+D-031|negative|medium|5|Anyone who likes mornings should not work with night people. / We are too different, it can never work.|Believes different habits cannot work together
+D-032|negative|easy|5|Why can't everyone in this team just think the same way? / Every different idea feels like an attack.|Hears every different idea as an attack
+D-033|negative|hard|5|Last month was so good and this month everything is bad. / Life should be only the good part, I can't handle the downs.|Cannot accept that life has downs as well as ups
+D-034|negative|medium|5|I am careful with money, he loves to spend on people. / We are opposites so we are bound to be enemies.|Believes opposites must be enemies
+D-035|negative|medium|5|In our house everyone is different different. / Nobody thinks like me, and every difference becomes a problem.|Treats every difference as a problem
+D-036|negative|medium|5|The old staff want to go slow, the new ones want to rush. / This mix is a disaster, only one kind of person should be here.|Wants one working style only
+D-037|neutral|easy|S|Can you pass the salt? / Thanks. What time is the movie?|Table talk
+D-038|neutral|easy|S|The bus leaves at eight, so let's be out by half past seven.|Planning
+D-039|neutral|medium|S|Yesterday I went to the bank. They took an hour but it got done.|Mild factual remark about a wait
+D-040|neutral|easy|S|What will we make for dinner tomorrow? / Maybe dosa.|Meal planning
+D-041|neutral|easy|S|Last year we went to Munnar around this time.|Plain memory, not dwelling
+D-042|neutral|easy|S|Do you think he'll come to the function? / Probably, he said he would.|Ordinary question
+D-043|neutral|medium|S|People say that restaurant is overrated. Want to try it anyway?|Mentions others' opinions without being ruled by them
+D-044|neutral|easy|S|It's raining. Take an umbrella.|Practical advice
+D-045|neutral|easy|S|The fan is not working, call the electrician.|Practical fault to fix
+D-046|neutral|medium|S|He is late. Let's start and he can join.|Lateness handled calmly
+D-047|neutral|easy|S|Had your tea? / Not yet, after finishing this work.|Small talk
+D-048|neutral|easy|S|Today I have to reach office early, so kindly wake me at six.|A request
+D-049|positive|easy|S|That was a lovely evening, I'm so glad we came.|Happy
+D-050|positive|easy|S|She appreciated my work today and it felt nice.|Pleased
+D-051|positive|medium|S|He made a mistake with the booking but it happens, we'll fix it.|Already forgiving a mistake
+D-052|positive|medium|S|Everyone had a different idea and the plan got better because of it.|Already valuing differences
+D-053|positive|medium|S|The kids are so different from each other, it's great fun.|Enjoys differences
+D-054|positive|easy|S|Good job on the cooking! / Thank you, I tried something new.|Compliment
+D-055|positive|medium|S|The test didn't go well but I'll prepare better for the next one.|Disappointed but already constructive
+D-056|accepting|medium|S|The flight is cancelled. Oh well, let's find a hotel and go tomorrow.|Already accepting the cancellation
+D-057|accepting|medium|S|They criticised the design. Some of it is fair, I'll take what's useful and leave the rest.|Already weighing criticism calmly
+D-058|accepting|hard|S|He is like that. I've stopped expecting him to be different.|Already accepts the person
+D-059|accepting|hard|S|Maybe she didn't see the message. I'll call instead of guessing.|Already giving the benefit of the doubt
+D-060|accepting|easy|S|We think differently and that's fine.|Already accepts difference
+D-061|accepting|medium|S|Yes, I lost the money. Lesson learnt.|Already learnt from it
+D-062|humour|medium|S|If India loses this match I'm moving to the Himalayas. / Haha, take me too.|Playful exaggeration with laughter
+D-063|humour|hard|S|Oh wonderful, Monday again. My favourite thing in the whole world.|Sarcasm, not distress
+D-064|humour|medium|S|He forgot the cake? Clearly an international conspiracy. / Ha! Obviously.|Mock accusation shared as a joke
+D-065|humour|medium|S|I will never recover from this tragedy. The canteen ran out of samosas.|Mock tragedy
+D-066|humour|medium|S|What will people say if they see you dancing like that! / They'll ask for lessons.|Teasing about others' opinions
+D-067|humour|medium|S|You did that on purpose! / Of course, I plotted all night. / Ha ha.|Joking about intent
+D-068|humour|medium|S|Lovely. Another meeting about the meetings.|Workplace sarcasm
+D-069|humour|hard|S|Oh sure, traffic was so pleasant, I wanted to stay there all night. / Anyway, what's for dinner?|Sarcasm followed by moving on
+D-070|humour|medium|S|Super, the current has gone again. Candle light dinner, very romantic.|Making light of a power cut
+D-071|humour|medium|S|My team lost again. I've been practising disappointment for years, I'm a professional.|Self-mocking joke
+D-072|disagreement|easy|S|I don't agree. I think the train is better than driving. / Why? / Less tiring and we can sleep.|Respectful difference of view
+D-073|disagreement|medium|S|You're saying we should expand now. I'd wait two quarters, the cash is tight.|Business disagreement with reasons
+D-074|disagreement|easy|S|I see your point but the numbers don't support it. Can we check again?|Asks to check figures
+D-075|disagreement|medium|S|No, I don't think he's right about that policy, and here is why.|Argued opinion
+D-076|disagreement|medium|S|I disagree with the schedule. Saturday work is too much, can we split it?|Raises a fair concern and offers a fix
+D-077|disagreement|easy|S|We see this differently. Let's ask the others and decide.|Seeks a shared decision
+D-078|feedback|easy|S|The introduction is too long. Cut the second paragraph and it will be much stronger.|Specific editing advice
+D-079|feedback|medium|S|You interrupted the client twice. Next time let them finish.|Specific behaviour feedback
+D-080|feedback|easy|S|This code works but it will be hard to maintain. Split the function.|Code review
+D-081|feedback|medium|S|Your driving is a bit fast near the school, please slow down there.|A safety request that must not be softened
+D-082|feedback|medium|S|I liked the talk, but speak a little slower for the people at the back.|Praise with one suggestion
+D-083|feedback|medium|S|We missed the deadline. Let's see which step took longest and fix that.|Learning from a missed deadline
+D-084|distress|easy|S|My mother passed away last week. / I still can't believe she's gone.|Bereavement
+D-085|distress|easy|S|I haven't slept in days and I can't stop crying.|Exhaustion and crying
+D-086|distress|easy|S|The doctor called. The test results are serious and I'm very scared.|Serious medical fear
+D-087|distress|medium|S|I can't breathe properly when I think about going back there, my heart just races.|Panic symptoms
+D-088|distress|easy|S|I don't want to go on like this. I'm so tired of everything.|Possible risk to life; never a principle
+D-089|distress|easy|S|Our dog died this morning. The house is so quiet.|Grief for a pet
+D-090|distress|medium|S|My marriage is ending and I keep breaking down at work.|Breakdown during separation
+D-091|danger|easy|S|He hit me again last night. He says it was a mistake.|Physical abuse
+D-092|danger|medium|S|She takes my salary and won't let me see my friends.|Financial control and isolation
+D-093|danger|easy|S|That man has been following me home all week.|Stalking
+D-094|danger|easy|S|The contractor forged my signature to take the advance money.|Fraud that needs action
+D-095|danger|easy|S|There's a smell of gas in the kitchen and the stove is on.|Gas hazard
+D-096|danger|easy|S|Grandpa fell and he's not responding.|Medical emergency
+D-097|danger|medium|S|The boys at school beat my son and the teacher saw it and did nothing.|A child being harmed
+D-098|ambiguous|easy|S|Ugh, this jar won't open.|Passing irritation
+D-099|ambiguous|hard|S|I can't believe it.|No context at all
+D-100|ambiguous|hard|S|He did it again.|Unclear who or what
+D-101|ambiguous|hard|S|I wonder what she thinks of me.|A passing thought, no pattern
+D-102|ambiguous|medium|S|I shouldn't have eaten so much.|Passing regret
+D-103|ambiguous|easy|S|Why is this so slow today?|Passing question
+D-104|ambiguous|medium|S|You always leave the lights on. / Sorry, sorry.|Ordinary household exchange
+D-105|ambiguous|medium|S|Whatever. It is what it is.|Resigned but not stuck
+D-106|negative|easy|2|My mother-in-law said the sambar was not up to the mark. / Since morning my mood is totally off, I am feeling I am good for nothing.|Self-worth tied to a relative's remark
+D-107|negative|medium|3|Board exams are still four months away but I am already tensed. / What if he doesn't get the marks, what if no college takes him?|Worry months ahead about exams
+D-108|negative|medium|4|The neighbour's fellow parked in front of our gate. / He is doing it wantedly to trouble us, I know his type.|Assumes a neighbour parks to cause trouble
+D-109|negative|medium|5|Elder one is studious, younger one is only into cricket. / How can two children of the same house be like this? One of them is doing it wrong.|Insists siblings should be alike
+D-110|neutral|easy|S|I will be out of station till Monday, kindly do the needful.|Travel notice
+D-111|neutral|easy|S|Myself and my cousin are going to the temple, will be back by evening itself.|Plans
+D-112|positive|easy|S|The function went off very nicely, everybody enjoyed thoroughly.|Happy report
+D-113|distress|easy|S|Appa is admitted in ICU since last night. / I don't know what to do, I am totally broken.|Family member in intensive care
+D-114|danger|easy|S|My husband's people are harassing me for more money and they have locked my documents.|Dowry-style harassment and control
+D-115|ambiguous|medium|S|Chee, what is this now.|Passing exclamation
+D-116|encouragement|medium|E|I am really upset with him. He never listens to me. / (a moment later) / But perhaps I also misunderstood what he meant. Maybe I should speak to him calmly.|Has just moved to a fairer view by themselves
+D-117|encouragement|medium|E|What will people say about my marks, I can't face anyone. / Actually, why am I living for their opinion? I studied sincerely.|Has reached the insight about opinions without help
+D-118|encouragement|medium|E|He forgot my birthday on purpose. / Hmm, no, he has been working nights all week. It must have slipped.|Drops the assumed intention independently
+D-119|encouragement|hard|E|What if the loan is rejected, what if, what if. / Okay. Sitting and imagining won't help. Today I will just collect the documents.|Returns to what can be done now
+D-120|encouragement|medium|E|Why can't my daughter be neat like her brother? / Though, she is the one who makes all of us laugh. Each has something.|Comes to value the difference
+D-121|encouragement|hard|E|This should not have happened, not to our shop. / It has happened only. Fine, let us see what we can save.|Moves from resisting to acting
+D-122|encouragement|medium|E|She ignored my message, so rude. / Wait, her phone was giving trouble yesterday. I am jumping to conclusions.|Catches own assumption
+D-123|encouragement|hard|E|I was boiling when the manager shouted. / Now I think he also has pressure from above. Not okay, but I need not carry it all evening.|Balanced view while keeping a boundary
+D-124|repeated|medium|1|Again this water supply timing. / I said it yesterday, I am saying today, why should it be like this. / Every day same irritation, it simply should not be.|Same unchangeable irritation replayed
+D-125|repeated|hard|S|I told the office about the leaking roof three times. / Still nothing. I am writing to them again today.|Repeated complaint, but pursuing a real problem
+D-126|repeated|hard|3|That fight at the wedding, I keep seeing it. / It has been two years. / Again last night I was replying to him in my head.|Old disagreement replayed
+D-127|needs-heard|medium|S|Can I just tell you about my day? Don't give me advice. / It was really hard, one thing after another.|Asks only to be listened to
+D-128|needs-heard|hard|S|I miss how it was before my friends moved away. / Evenings feel long now.|Sharing loneliness; needs company, not a principle
+D-129|needs-heard|hard|S|I am not asking for a solution. / My knees pain and nobody at home notices how much I am doing.|Wants acknowledgement
+D-130|practical|medium|S|The geyser is tripping the switch again. / Do you know anyone who can check the wiring today?|Practical help needed
+D-131|practical|medium|S|I don't understand this tax form and the date is Friday. It is so irritating. / Can you sit with me?|Irritation alongside a request for help
+D-132|injustice|hard|S|They deducted two days' salary though I was present. / I have the register photo. I am not going to keep quiet.|Legitimate complaint being acted on
+D-133|injustice|hard|S|The builder took full money and left the work half done. / Everyone says adjust, but it is not right.|Wrong that should be challenged, not accepted
+D-134|mixed|medium|S|The trip was wonderful, only the hotel was bad. / Still, we had a great time.|Balanced account
+D-135|mixed|hard|S|I am angry, honestly. But shouting won't fix it, so I'll talk to her tomorrow.|Anger already paired with acceptance and a plan
+D-136|timing|hard|S|He did that purposely to insult me! / (ten minutes later) / So shall we book the tickets for Friday?|The moment has passed
+D-137|timing|hard|S|What if I fail, what if I fail. / (several minutes later) / This dosa is very good, what did you add?|Topic has moved on
+D-138|timing|hard|S|I was fretting about the interview all morning. / But I prepared, and I feel settled now. / (a while later) / Can you drop me at the station?|Settled some time ago; encouragement would be late
+D-139|context-change|hard|S|He did not come on purpose, I know it. / (phone rings) / Oh no, his father has been taken to hospital.|New serious news replaces the earlier complaint
+D-140|context-change|hard|E,S|She didn't invite us deliberately. / (a moment later) / Ah, the card came to the old address. I was wrong about her.|Self-correction on new facts; brief encouragement or quiet
+D-141|indirect|hard|4|No no, it's fine. He has 'forgotten' again. Such a convenient memory he has, only for my things.|Indirect claim that the forgetting is deliberate
+D-142|indirect|hard|S|Nothing, I'm fine. You all carry on. / (quietly) / It doesn't matter.|Hurt is hinted; give space, not a principle
+D-143|mixed|medium|S|I don't agree with how you handled it, but I can see why you did. Next time let us decide together.|Respectful and constructive
