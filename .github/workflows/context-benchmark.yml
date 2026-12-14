@@ -1,0 +1,44 @@
+name: Context benchmark
+
+on:
+  workflow_dispatch:
+    inputs:
+      split:
+        description: "Cases to run (use held only once, for the final score)"
+        type: choice
+        options: [dev, held]
+        default: dev
+  push:
+    paths: [evaluation/**, .github/workflows/context-benchmark.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["qwen3:0.6b", "qwen3.5:0.8b", "qwen3.5:2b"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Ollama
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          curl -sf http://127.0.0.1:11434/api/tags >/dev/null || (nohup ollama serve >/tmp/ollama.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
+          ollama --version
+      - name: Download model
+        run: ollama pull "${{ matrix.model }}"
+      - name: Run benchmark
+        run: |
+          python3 evaluation/run_eval.py --models "${{ matrix.model }}" --split "${{ inputs.split || 'dev' }}"
+          ollama list
+          cat evaluation/results/*.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save results
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ strategy.job-index }}
+          path: evaluation/results/

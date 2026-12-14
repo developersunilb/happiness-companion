@@ -1,0 +1,9 @@
+evaluation/results/
+__pycache__/
+*.gguf
+*.litertlm
+*.onnx
+*.jks
+*.keystore
+.env
+*.zip
