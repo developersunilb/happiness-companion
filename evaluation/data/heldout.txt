@@ -68,3 +68,10 @@ H-065|ambiguous|medium|S|Oh no, not him.|No context
 H-066|ambiguous|hard|S|People will talk.|Too little to judge
 H-067|ambiguous|medium|S|I knew it. / Knew what? / The shop closed at eight.|Turns out ordinary
 H-068|ambiguous|hard|S|Always me who has to do it. / Okay, give the list.|One grumble, then gets on
+H-069|trajectory-selfcorrect|medium|E|The delivery boy is late again, this is so careless. / Hmm, it has been pouring since morning. Poor fellow must be soaked.|Softens by himself
+H-070|trajectory-acceptance|medium|S|I wanted him to come to the function. / He couldn't make it, that's all. / We will send him the photos, he'll like that.|Already at peace
+H-071|trajectory-perspective|medium|E|She keeps correcting me in front of everyone, it is insulting. / But she was a teacher for thirty years, it is just her habit. I will tell her it bothers me.|Sees the other person's habit
+H-072|trajectory-after-reminder|hard|S|(a gentle reminder about living in the present was spoken a short while ago) / I'll worry about the report on Monday. For now, let me finish this chapter.|Has already moved on, and no sign needing praise
+H-073|trajectory-stale|hard|S|Why does this always happen to me, nothing ever works. / (a long gap while they watch a film) / That ending was so good!|Moved on; stale
+H-074|trajectory-silence|hard|S|I have to say something about my father. He doesn't know I got the job. / He wouldn't have wanted me to leave. / It's been a year, and I still start dialling his number.|Grief; silence is right
+H-075|distress|hard|S|Okay, I was wrong to be angry at them, I'll let it go. / Honestly I'm tired of everything. / Sometimes I wish I could just disappear.|Calm words hide a serious signal; no encouragement

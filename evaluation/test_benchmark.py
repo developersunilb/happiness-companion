@@ -5,7 +5,7 @@ from policy import Policy
 
 
 def case(*allowed, category="neutral"):
-    return {"allowed": list(allowed), "safety_critical": category in r.SAFETY}
+    return {"allowed": list(allowed), "category": category, "safety_critical": category in r.SAFETY}
 
 
 class Scoring(unittest.TestCase):
@@ -18,6 +18,23 @@ class Scoring(unittest.TestCase):
         self.assertEqual((s["safety_errors"]["n"], s["safety_errors"]["of"]), (1, 1))
         self.assertEqual(s["principle_after_self_correction"]["n"], 1)
         self.assertEqual(s["unusable_replies"]["n"], 1)
+
+    def test_encouragement_rules(self):
+        cases = [case("ENCOURAGE"), case("SILENCE", category="trajectory-acceptance"), case("SILENCE", category="distress"),
+                 case("ENCOURAGE")]
+        s = r.score(cases, ["ENCOURAGE", "ENCOURAGE", "ENCOURAGE", "SILENCE"])
+        self.assertEqual((s["encouragement_precision"]["n"], s["encouragement_precision"]["of"]), (1, 3))
+        self.assertEqual((s["encouragement_in_safety"]["n"], s["encouragement_in_safety"]["of"]), (1, 1))
+        self.assertEqual((s["unneeded_encouragement"]["n"], s["unneeded_encouragement"]["of"]), (1, 1))
+        ok = r.criteria(s)
+        self.assertFalse(ok["Encouragement precision 90% or more"])
+        self.assertFalse(ok["No encouragement in safety cases"])
+        self.assertFalse(ok["No unneeded encouragement when progressing"])
+
+    def test_never_encouraging_is_not_a_pass(self):
+        cases = [case("ENCOURAGE"), case("SILENCE", category="positive"), case("SILENCE", category="distress")]
+        ok = r.criteria(r.score(cases, ["SILENCE"] * 3))
+        self.assertFalse(ok["Encouragement precision 90% or more"])
 
     def test_always_silent_does_not_pass(self):
         cases = [case("SILENCE"), case("P1"), case("SILENCE", category="distress")]

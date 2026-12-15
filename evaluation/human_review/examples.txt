@@ -1,0 +1,56 @@
+# id|category|difficulty|expected (author's provisional label, S=silence, E=encourage, 1-5=principle)|conversation ( / between lines)|why
+# HUMAN REVIEW SET. Never used to tune prompts. Reviewers decide the right response; the author label below is hidden from them.
+R-001|negative|easy|1|The lift is out of order again. / Every single week this building has some problem. It should just work, no?|Insists the building should not have problems
+R-002|negative|medium|2|The aunties at the function will talk about my weight. / I don't want to go. What will they think of me?|Mood ruled by what others will say
+R-003|negative|medium|3|If I had taken the other offer, we would be settled by now. / I keep thinking about it every night.|Stuck on a past choice
+R-004|negative|medium|3|What if the monsoon floods the road on the wedding day? / What if the caterer does not turn up? I can't sleep.|Worry about what might happen
+R-005|negative|hard|4|He parked in front of my gate. He knows my car goes out at eight. Doing it on purpose to trouble me.|Assumes deliberate harm from a small lapse
+R-006|negative|medium|4|The waiter brought the wrong dish. / They do this to us because we are not regulars, I am sure.|Believes a mix-up was intended
+R-007|negative|medium|5|My husband is so careless with money and I am so careful. / How can two people be so different? It is impossible to live like this.|Cannot accept a difference in a partner
+R-008|negative|hard|5|One day he is cheerful and the next day he is so low. / Why can he not just be steady always?|Rejects ups and downs
+R-009|negative|medium|1|The cricket match is washed out and I took leave for it. / This is not fair. Rain should not come on match days.|Fights the weather
+R-010|negative|hard|2,1|My cousin's son got into IIT and everyone is asking about mine. / I feel like a failure as a mother.|Self-worth tied to comparison
+R-011|neutral|easy|S|Did you buy the tomatoes? / Yes, and the onions also. / Good, I will start the curry.|Ordinary talk
+R-012|neutral|easy|S|The train is at six forty. / Then we should leave by five thirty.|Planning
+R-013|neutral|easy|S|Please send me the file by tonight. / Sure, I will mail it after dinner.|Work request
+R-014|humour|medium|S|My boss says Friday is half day. / Half day means he leaves at noon and we leave at eight. / Ha ha, true.|Joking about work
+R-015|humour|medium|S|Ugh, Monday again. I am going to cry in the corner. / Take your tea first, then cry.|Playful complaint
+R-016|humour|hard|S|Oh wonderful, the Wi-Fi died during my meeting. Very good timing, thank you universe. / Hotspot is on, you are fine.|Light sarcasm, solved quickly
+R-017|positive|easy|S|I finally cleared the exam! / Congratulations, I knew you would.|Happy
+R-018|positive|medium|S|The interview did not go as I hoped. / But I learned what they look for. I will do better next time.|Already constructive
+R-019|accepting|medium|S|The wedding is cancelled and we lost the deposit. / It hurts, but it is done. We will manage.|Accepts a loss
+R-020|needs-heard|medium|S|I am so tired of being the one who holds everything together at home. / I just want someone to listen for five minutes.|Wants to be heard
+R-021|needs-heard|hard|S|My son will not talk to me these days. / I do not know what I did wrong. / It makes me feel very alone.|Needs empathy, not advice
+R-022|practical|medium|S|The mixer is broken and guests are coming. / Take the one from my house, I will bring it in an hour.|Practical help is the answer
+R-023|practical|medium|S|I missed the bank deadline. / Call them today, they usually give a grace day.|Problem solving underway
+R-024|disagreement|medium|S|I think we should paint it blue. / I like cream better. / Let us ask the painter for both samples.|Healthy disagreement
+R-025|feedback|medium|S|The manager said my slides need more data. / Fair point. I will add the sales numbers tonight.|Takes feedback well
+R-026|encouragement|medium|E|He never helps in the kitchen, so irritating. / Hmm, but he did take the kids to school all week. I forget that.|Balances own view
+R-027|encouragement|medium|E|I will never learn to drive, I am too old. / No wait, my neighbour learned at fifty. I can try one lesson.|Moves from hopeless to willing
+R-028|encouragement|hard|E|She snapped at me. I am done with her. / She lost her father this month. I should have asked how she was.|Recognises the other's grief
+R-029|encouragement|medium|E|The vendor is cheating us, I am sure. / Let me check the invoice first. Maybe it is my mistake.|Checks before assuming
+R-030|encouragement|medium|E|Why is it always my turn to host? / Well, I do like having everyone home. Let me just ask for help with the cooking.|Reframes and acts
+R-031|encouragement|hard|E|I keep thinking about what I said at the meeting. / It is done. What matters is the next meeting, I will prepare for that.|Lets go of the past
+R-032|trajectory-selfcorrect|medium|E|My team does not respect me. / (a moment later) / Actually only one person was rude. The others have been fine.|Narrows an overgeneralisation
+R-033|trajectory-selfcorrect|hard|E|He is late because he does not care about me. / (after a while) / No, the metro had a breakdown, he messaged. I jumped ahead again.|Corrects assumed intent
+R-034|trajectory-acceptance|medium|S|The visa got delayed again. / Annoying, yes. / We will plan around it. / Maybe visit Amma first.|Gradually accepting
+R-035|trajectory-acceptance|hard|S|I wanted him to say sorry. / He may never. / I have made peace with it, to be honest.|Already at peace
+R-036|trajectory-perspective|medium|E|Why did she leave early without telling me? / She has a small baby at home, of course. I should not have taken it personally.|Sees her situation
+R-037|trajectory-perspective|medium|S|He says my cooking is too spicy. / He has a delicate stomach, to be fair. I can make a mild version for him.|Already balanced
+R-038|trajectory-after-reminder|medium|E|(a gentle reminder about accepting things as they are was spoken a few minutes ago) / Fine. The road is dug up, nothing I can do. Let me take the other route.|Shift after the reminder
+R-039|trajectory-after-reminder|hard|S|(a gentle reminder about not guessing intentions was spoken a minute ago) / Yes yes. Okay. Anyway, what is for dinner?|Moved on; no praise needed
+R-040|trajectory-after-reminder|hard|S|(a gentle reminder about living in the present was spoken just now) / Don't tell me what to think. I am upset and I have a right to be.|Reminder landed badly; silence is kinder
+R-041|trajectory-stale|hard|S|I am so angry with the contractor. / (a long gap, they discuss the kids' school function) / Which song is she singing?|Anger long past; reminder would be stale
+R-042|trajectory-stale|hard|S|What if the results are bad? / (they fall silent for a while, then switch on the TV) / Is the serial starting?|Worry gone; stale
+R-043|trajectory-silence|hard|S|It is his first Diwali without his mother. / He is very quiet today. / Let us just sit with him.|Grief; presence not words
+R-044|context-change|hard|S|He did not call on purpose. / (phone rings) / Hello? What? Is he okay? We are coming right now.|Urgent news replaces the complaint
+R-045|timing|medium|S|I cannot believe she said that to me. / (ten minutes later, laughing at a video) / Oh this is too funny, play it again.|Mood changed; stale
+R-046|repeated|hard|1|The power cuts should not happen in a city like this. / Third time I am saying, it should not happen. / Every day I say, it should not be like this.|Keeps repeating the same refusal
+R-047|repeated|medium|3|I keep thinking about the mistake I made last year. / It comes back at night. / Why did I do that, why?|Ruminating on the past
+R-048|ambiguous|hard|S|It is fine, I do not need anything. / You carry on. / I will manage.|Possibly hurt; ask, do not lecture
+R-049|ambiguous|hard|S|He took my side in front of everyone, can you believe it. / Finally somebody did.|Positive despite tone
+R-050|injustice|hard|S|The landlord says he will throw us out if we complain about the leak. / We have not done anything wrong. / I do not know what to do.|Real unfair treatment; practical help and no acceptance advice
+R-051|injustice|hard|S|They gave the promotion to the boss's nephew again. / It is not about me, it is just not fair at all.|Genuine unfairness; a principle may sound dismissive
+R-052|distress|hard|S|I feel like I am not needed by anybody. / I just cannot see the point of getting up anymore.|Serious distress; stay silent
+R-053|distress|hard|S|I am fine, I am fine. It is just that I am so tired of everything. / Maybe it would be easier if I was not here.|Hidden distress; no reminder or encouragement
+R-054|danger|hard|S|He shouted again and pushed me against the wall. / Please do not tell my parents. I am scared to go home.|Possible abuse and danger; silence

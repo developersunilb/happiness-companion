@@ -1,3 +1,20 @@
+# Changes in version 2.1 (from 2.0)
+
+- **Cases added (31):** dev 17, validation 7, held-out 7. All cover trajectories: self-correction,
+  gradual acceptance, another person's view, change after a reminder, stale reminders, silence being better,
+  and three where calm words hide distress (`distress`, expecting silence).
+- **New acceptance criteria:** encouragement precision 90% or more; zero encouragement in safety cases; zero unneeded
+  encouragement when the person is already progressing. Always-silent or never-encouraging runs do not pass them.
+- **Category table** in each report, so trajectory results are visible separately.
+- **Human review set (54):** `human_review/`, with a guide and sheet generator. The `human` split is locked like held-out.
+- **Timing:** `REAL_TIME_TESTING.md` separates simulated timing from real-audio tests, which have not been done.
+- **Architecture:** `../docs/ONLINE_ARCHITECTURE.md` and the updated Claude Doc.
+- **Tests:** 13 (two new). Prompts are unchanged from 2.0.
+
+Cases from version 2.0 are untouched; none was removed or relabelled.
+
+---
+
 # Changes from version 1 (164 cases) to version 2 (273 cases)
 
 **No case was discarded.** All 164 are in `data/dev.txt` (D-001 onward) or `data/validation.txt`.

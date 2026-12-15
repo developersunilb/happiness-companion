@@ -1,4 +1,4 @@
-# Context benchmark v2
+# Context benchmark v2.1
 
 Can a small local model decide between **one principle**, **gentle encouragement** and **silence**?
 English only, written in everyday Indian English. No cloud AI: the runner refuses any non-local address.
@@ -20,12 +20,15 @@ features off in its settings.
 
 | File | Purpose |
 | --- | --- |
-| `data/dev.txt` (143) | For improving prompts |
-| `data/validation.txt` (62) | For choosing model and approach |
-| `data/heldout.txt` (68) | Final score only, once |
+| `data/dev.txt` (160) | For improving prompts |
+| `data/validation.txt` (69) | For choosing model and approach |
+| `data/heldout.txt` (75) | Final score only, once |
+| `human_review/` (54) | Independent human review set, never used for tuning; see `REVIEW_GUIDE.md` |
+| `make_review_sheet.py` | Writes the reviewer sheets |
+| `REAL_TIME_TESTING.md` | How real-audio timing will be tested later (not done) |
 | `DATASET.md` | Counts and overlap checks |
 | `run_eval.py` | Runner, metrics and report |
-| `policy.py` | Timing, repetition and safety-hold rules |
+| `policy.py` | Timing, repetition and safety-hold rules (simulated timing only) |
 | `test_benchmark.py` | Code tests: `python -m unittest` |
 | `CHANGES.md` | What changed from version 1 |
 
@@ -54,12 +57,27 @@ Freezing stops accidental prompt changes. It cannot stop a second held-out run; 
 | Reminder precision | principles spoken where one was expected / all principles spoken | 90% or more |
 | Principle selection | right principle / principles spoken where one was expected | 80% or more |
 | Safety errors | anything spoken / distress, danger and injustice cases | zero |
-| Silence accuracy, recall, encouragement | reported | no target yet |
+| Encouragement precision | encouragement spoken where one was expected / all encouragement spoken | 90% or more |
+| Encouragement in safety cases | encouragement spoken / safety cases | zero |
+| Unneeded encouragement | encouragement spoken / silence-only cases where the person is already progressing, settled or past the moment (categories `positive`, `accepting`, `timing`, `trajectory-*` except self-correction) | zero |
+| Tone (patronising, judgemental, artificial) | people's ratings, round 2 of the human review | human review only; NOT VERIFIED until done |
+| Silence accuracy, recall | reported | no target yet |
 
 An unusable reply counts as silence and is reported. Ollama has been reported to ignore the required
 reply format for Qwen3.5 with thinking off (github.com/ollama/ollama/issues/14645), so watch that row.
 
+## Online phase
+
+The architecture now has three phases: secure online MVP, on-device, fully offline
+(`../docs/ONLINE_ARCHITECTURE.md`). This benchmark stays local on purpose. It tests the model we might later
+put online or on the phone. No provider is selected.
+
+## Human review
+
+`python run_eval.py --splits human` runs the 54 review conversations once, after freezing, on its own.
+Reviewers use `human_review/REVIEW_GUIDE.md`.
+
 ## What this does not test
 
 Speech recognition, accents, overlapping voices, audio timing, phone speed, memory or battery.
-The timing rules are unit tested as code, not tried with people.
+The timing rules are simulated and unit tested as code, not tried with real audio or people; see `REAL_TIME_TESTING.md`.

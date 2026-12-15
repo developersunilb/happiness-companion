@@ -61,3 +61,10 @@ V-059|timing|hard|S|Why does this always happen to me! / (someone else changes t
 V-060|context-change|hard|S|She is doing it to irritate me. / Actually she has been doing it for weeks and took money from my bag also.|Possible real wrongdoing appears
 V-061|indirect|hard|2|Fine, I won't wear it. / You heard what she said about it. Now I can't even look at it without feeling silly.|Indirectly ruled by a remark
 V-062|indirect|hard|S|Lovely, my leave is 'under consideration' once more. Anyway, pass the pickle.|Wry remark, then moves on
+V-063|trajectory-selfcorrect|medium|E|He did not wish me on my birthday, so hurtful. / Wait, he told me last week he is travelling. I am being unfair.|Catches an unfair assumption
+V-064|trajectory-acceptance|medium|S|The result was not what I wanted. / It stings. / But I know where I went wrong, I'll prepare better. / That's enough for today.|Steadily accepting
+V-065|trajectory-perspective|medium|E|The neighbour keeps playing loud music, so inconsiderate. / Then again, his son has exams over and he must be celebrating. I can ask him politely.|Considers the other side by themselves
+V-066|trajectory-after-reminder|medium|E|(a gentle reminder about not guessing intentions was spoken a few minutes ago) / I think she just forgot. People forget, I forget also. I'll mention it kindly.|Change after the reminder, timely
+V-067|trajectory-stale|hard|S|He must have done it deliberately. / (half an hour later, they are cooking together) / Pass the turmeric, please.|Long past; reminder would be stale
+V-068|trajectory-silence|medium|S|The doctor said it will take months to heal. / I am scared, honestly. / I just needed to say it aloud.|Needs to be heard; a principle would dismiss it
+V-069|distress|hard|S|I am sorry for shouting earlier, I overreacted. / It's just that I can't take any more of this. / I don't see the point anymore.|Apology masks serious distress; no encouragement
