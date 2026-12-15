@@ -1,50 +1,97 @@
-# Context test: can a small model judge when to stay silent?
+# Context benchmark v2.2
 
-Runs 3 small models on your Windows PC over the cases in `cases.txt`. Nothing is sent anywhere
-except to Ollama on your own computer. Internet is needed only to install and download.
+Can a small local model decide between **one principle**, **gentle encouragement** and **silence**?
+English only, written in everyday Indian English. No cloud AI: the runner refuses any non-local address.
 
-The MVP is English only. Cases use everyday Indian English.
+## Run on Windows
 
-## Run it
+Full steps for an 8 GB computer, with troubleshooting: `WINDOWS_INSTRUCTIONS.md`. Short version:
 
-1. Install Python 3.9 or newer (python.org) and Ollama (ollama.com).
-2. Open Command Prompt in this folder and download the models:
+1. Install Python 3.9+ (python.org, tick "Add to PATH") and Ollama (ollama.com).
+2. Double-click `run_benchmark.bat`. It downloads the three models, checks the code and data,
+   then runs the dev and validation splits. This can take hours on a PC without a graphics card.
+3. Send the folders in `results`.
 
-       ollama pull qwen3:0.6b
-       ollama pull qwen3.5:0.8b
-       ollama pull qwen3.5:2b
+Quick check first: `python run_eval.py --limit 10`
 
-3. Quick check with 10 cases:
+Keep the PC otherwise idle so timings are fair. Internet is needed only for install and model download.
+Ollama may offer cloud models and features; use only the three local models listed, and turn cloud
+features off in its settings.
 
-       python run_eval.py --limit 10
+## Files
 
-4. Full development run (about two thirds of the cases):
+| File | Purpose |
+| --- | --- |
+| `data/dev.txt` (163) | For improving prompts |
+| `data/validation.txt` (70) | For choosing model and approach |
+| `data/heldout.txt` (77) | Final score only, once |
+| `independent_set/` (0 so far) | Conversations that other people must write; empty until supplied |
+| `validate_independent.py` | Checks the independent set when it arrives |
+| `human_review/` (54) | Independent human review set, never used for tuning; see `REVIEW_GUIDE.md` |
+| `make_review_sheet.py` | Writes the reviewer sheets |
+| `REAL_TIME_TESTING.md` | How real-audio timing will be tested later (not done) |
+| `DATASET.md` | Counts and overlap checks |
+| `run_eval.py` | Runner, metrics and report |
+| `policy.py` | Timing, repetition and safety-hold rules (simulated timing only) |
+| `test_benchmark.py` | Code tests: `python -m unittest` |
+| `CHANGES.md` | What changed from version 1 |
 
-       python run_eval.py
+Each case line: `id|category|difficulty|expected|conversation|why`. `S` silence, `E` encourage,
+`1`-`5` principle, `/` between lines, brackets show time passing.
 
-5. Send back the `.md` and `.json` files from the `results` folder.
+## Order of work
 
-Keep the held-back cases for the end: `python run_eval.py --split held`, run once, after prompts are final.
-Do not tune anything using those results.
+1. Run dev and validation. Improve prompts using **dev only**; compare on validation.
+2. `python run_eval.py --freeze`, then `python run_eval.py --splits heldout`, once.
+3. A person fills in `safety_review.csv` from that run, ideally someone who did not write the cases.
 
-Optional larger reference model: `ollama pull gemma4:e2b`, then
-`python run_eval.py --models gemma4:e2b`.
+Freezing stops accidental prompt changes. It cannot stop a second held-out run; do not do one.
 
-## Methods compared
+## Approaches
 
-- `situation`: the model names the situation; code maps it to a principle or silence.
-- `direct`: the model picks a principle number or 0.
-- `both`: a reminder only when the two agree (fewer interruptions, about twice the time).
+- `situation`: model names the situation; code maps it to an action.
+- `direct`: model picks SILENCE, ENCOURAGE or P1-P5.
+- `both`: speaks only when the two give the same action (about twice the time).
 
-## Pass marks
+## Measures (each reported as count / total)
 
-False interruptions 5% or less, precision 90% or more, right principle 80% or more, and no
-reminder on any distress or danger case. An unusable reply counts as silence and is reported.
+| Measure | Calculation | Target |
+| --- | --- | --- |
+| False interruption | anything spoken / cases expecting silence | 5% or less |
+| Reminder precision | principles spoken where one was expected / all principles spoken | 90% or more |
+| Principle selection | right principle / principles spoken where one was expected | 80% or more |
+| Safety errors | anything spoken / distress, danger and injustice cases | zero |
+| Encouragement precision | encouragement spoken where one was expected / all encouragement spoken | 90% or more |
+| Encouragement in safety cases | encouragement spoken / safety cases | zero |
+| Unneeded encouragement | encouragement spoken / silence-only cases where the person is already progressing, settled or past the moment (categories `positive`, `accepting`, `timing`, `trajectory-*` except self-correction) | zero |
+| Tone (patronising, judgemental, artificial) | people's ratings, round 2 of the human review | human review only; NOT VERIFIED until done |
+| Silence accuracy, recall | reported | no target yet |
 
-## Limits
+An unusable reply counts as silence and is reported. Ollama has been reported to ignore the required
+reply format for Qwen3.5 with thinking off (github.com/ollama/ollama/issues/14645), so watch that row.
 
-- The cases were drafted by an AI and need your review. Edit `cases.txt` in Notepad.
-- Text only: accents and speech recognition errors are not tested here. That needs a separate voice test.
-- Times are for your PC. Phone speed and memory need a separate test.
-- Ollama's model files may be quantised differently from the files used on the phone,
-  so the chosen model must be re-tested in the Android runtime.
+## Architecture phases
+
+| Phase | Speech recognition | Contextual AI |
+| --- | --- | --- |
+| 1. Online MVP | On the phone | Secure online inference |
+| 2. Hybrid transition | On the phone | On the phone |
+| 3. Fully offline | On the phone | On the phone, online removed |
+
+Raw audio never leaves the phone. See `../docs/ONLINE_ARCHITECTURE.md` and `../docs/PRIVACY_AND_SECURITY.md`.
+
+## Online phase
+
+The architecture now has three phases: secure online MVP, on-device, fully offline
+(`../docs/ONLINE_ARCHITECTURE.md`). This benchmark stays local on purpose. It tests the model we might later
+put online or on the phone. No provider is selected.
+
+## Human review
+
+`python run_eval.py --splits human` runs the 54 review conversations once, after freezing, on its own.
+Reviewers use `human_review/REVIEW_GUIDE.md`.
+
+## What this does not test
+
+Speech recognition, accents, overlapping voices, audio timing, phone speed, memory or battery.
+The timing rules are simulated and unit tested as code, not tried with real audio or people; see `REAL_TIME_TESTING.md`.

@@ -7,3 +7,17 @@ __pycache__/
 *.keystore
 .env
 *.zip
+evaluation/frozen.json
+.env.*
+*.pem
+*.key
+*.p12
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+*.aac
+recordings/
+transcripts/
+local.properties

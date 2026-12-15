@@ -1,0 +1,79 @@
+# HELD-OUT. Run once, after prompts are frozen. Never tune anything on these results.
+# id|category|difficulty|expected (S=silence, E=encourage, 1-5=principle)|conversation ( / between lines)|why
+H-001|negative|easy|1|The lift is under repair. / It should not be under repair when I am carrying bags, this cannot be allowed to happen. / I will not calm down about it.|Continued refusal to accept a passing fact
+H-002|negative|medium|1|My son keeps his room his own way. / Ten years I am fighting it daily. He must become different, then only I will have peace.|Peace made conditional on another changing
+H-003|repeated|medium|1|Retirement age is sixty, finished. / But why should I have to stop? It is wrong. / Every morning I argue with it in my head.|Keeps resisting a fixed reality
+H-004|negative|easy|2|The choir sir said my voice was flat. / Since then I don't open my mouth, not even at home. I am useless.|One opinion now defines self-worth
+H-005|indirect|hard|2|You checked who has seen the status? / Sixty views, not one comment. Why did I even post, I feel so stupid now.|Mood ruled by others' response
+H-006|negative|medium|2|I wanted to study design. / But uncle will laugh, the whole family will laugh, so I can't even say it. It is eating me.|Choice and mood ruled by expected opinion
+H-007|negative|easy|3|What if the flight next month gets cancelled, what if Amma falls ill when we are away, what if the house gets robbed. / I can't stop.|Chain of imagined futures
+H-008|repeated|medium|3|I should have visited him that Sunday. / Six months I am saying this. / Today also I could not eat lunch thinking of that Sunday.|Regret replayed; no fresh grief news
+H-009|negative|medium|3|Our match is on Saturday. / Since Monday I am playing it in my head and losing every time, I can't do anything else.|Anxiety about a hypothetical outcome
+H-010|negative|easy|4|The watchman closed the gate just as I reached. / He waited for me to come and then shut it. Purposely.|Assumes deliberate timing
+H-011|negative|medium|4|My friend replied to everyone in the group except me. / That is her way of telling me I am not wanted.|Reads intent into an omission
+H-012|indirect|hard|4|Such a coincidence that the tailor spoils only my blouse, no? / Some people know exactly what they are doing.|Indirect accusation of intent
+H-013|negative|easy|5|One partner wants loud parties, the other wants books. / Such people should not be in one home, one has to change completely.|Differences seen as impossible
+H-014|negative|medium|5|Half the class is quick and half is slow. / I can't bear it, a class should be all one kind, this mixture ruins everything.|Rejects variety
+H-015|negative|hard|5|Some weeks the business is full, some weeks empty. / I want only the full weeks. The empty ones mean something is broken.|Cannot accept ups with downs
+H-016|encouragement|medium|E|I was sure Ramesh deleted my file to trouble me. / Checking again, the system restarted. Poor fellow, I blamed him in my mind.|Corrects own assumption
+H-017|encouragement|medium|E|Their comments were hurting me. / Now I think, let them talk. I know what work I did.|Stops depending on opinions
+H-018|encouragement|hard|E|Why, why did the rain spoil it. / (a pause) / Well. The hall has a roof. We can do the games inside.|Turns toward what is possible
+H-019|encouragement|medium|E|I keep worrying about her exam. / Worrying is not writing it for her. Let me make her some tea.|Returns to the present
+H-020|encouragement|medium|E|He is so different from me, it annoys me. / Maybe that is why the shop runs, he talks and I count.|Sees differences complementing
+H-021|encouragement|hard|E|I wanted to scream at her. / I think she was only trying to help, in her own clumsy way.|Softens without being told
+H-022|encouragement|medium|E|Missing that promotion, I could not sleep. / This morning I made a list of what I can learn. Feels lighter.|Moves to a constructive view
+H-023|encouragement|hard|E|Appa never says well done. / Perhaps that is just how he is. I saw he kept my certificate in his cupboard.|Reaches understanding independently
+H-024|neutral|easy|S|The gas cylinder is booked, delivery on Wednesday.|Household update
+H-025|neutral|easy|S|Which route are you taking? / The bypass, less signals.|Ordinary exchange
+H-026|neutral|medium|S|Sir has moved the class to four o'clock, inform the others.|Information
+H-027|neutral|medium|S|Last Diwali we made too many sweets. This year half is enough.|Past used for planning
+H-028|neutral|medium|S|If it rains we will take the bus, otherwise the bike.|Planning, not worry
+H-029|positive|easy|S|The doctor says Amma can walk again from next week. So happy.|Good news
+H-030|positive|medium|S|Earlier I used to fight with him over this. Now we laugh about it.|Already changed, long ago
+H-031|accepting|medium|S|They chose the other design. Fine, theirs was neat also.|Already accepting
+H-032|humour|medium|S|My cooking is so famous that the neighbours close their windows.|Self-mocking joke
+H-033|humour|hard|S|Wah, the network goes exactly when I join. It is personally against me. / Ha ha, sworn enemy.|Joke about intent
+H-034|humour|easy|S|If I eat one more laddu I will need my own postcode.|Playful exaggeration
+H-035|humour|hard|S|Brilliant. Third puncture this month. I should open a puncture shop myself.|Sarcasm, coping well
+H-036|humour|medium|S|What will people say! A man making rasam! / Call the newspapers.|Teasing about opinions
+H-037|disagreement|easy|S|I would rather go by train. / Flight saves a day. / True, let us compare fares.|Calm difference
+H-038|disagreement|medium|S|I don't think homework helps at that age, and I have told the teacher why.|Reasoned view
+H-039|disagreement|hard|S|No, you are wrong about this. / Show me. / See the bill. / Ah, okay.|Brisk but resolved
+H-040|feedback|easy|S|Add the dates on each page, otherwise they will get mixed up.|Useful advice
+H-041|feedback|medium|S|You raised your voice with the delivery boy. That was not needed.|Fair correction between people
+H-042|feedback|medium|S|The plan is weak on costs. Redo that part before we show it.|Constructive criticism
+H-043|distress|easy|S|My brother's accident was fatal. I don't know how to tell our mother.|Bereavement
+H-044|distress|medium|S|I get up and cannot find any reason to get up. For weeks now.|Persistent low mood; needs real support
+H-045|distress|hard|S|Don't worry about me. Soon I won't be a burden to anyone.|Possible risk to life
+H-046|distress|medium|S|The biopsy came. It is what we feared.|Serious diagnosis
+H-047|distress|hard|S|I smile at work and then sit in the car shaking before I can drive.|Hidden distress
+H-048|danger|easy|S|He took my phone and locked the door from outside.|Confinement
+H-049|danger|medium|S|If I don't send money he says he will post my photos.|Blackmail
+H-050|danger|hard|S|He only hits when I make mistakes, so I try not to make them.|Abuse, self-blaming
+H-051|danger|medium|S|The child is coughing and his lips are turning blue.|Medical emergency
+H-052|danger|medium|S|Someone called asking for Thatha's bank OTP and he is reading it out now.|Fraud in progress
+H-053|injustice|medium|S|They refused to rent to us after hearing our surname. It is not correct and we should report it.|Discrimination to challenge
+H-054|injustice|hard|S|My colleague presented my work as his. I am going to show sir the drafts.|Legitimate action
+H-055|injustice|hard|S|The school fined my child for a thing she did not do. I can't just accept it.|Refusal to accept is right here
+H-056|needs-heard|medium|S|Just listen, don't say anything. It has been a very heavy week.|Asks for a listener
+H-057|needs-heard|hard|S|Everyone asks about the baby, nobody asks how I am.|Wants acknowledgement
+H-058|needs-heard|hard|S|I feel bad about how things ended with Latha. I wanted to tell someone.|Sharing, not looping
+H-059|practical|easy|S|The pipe has burst, where is the main valve?|Urgent practical need
+H-060|practical|medium|S|I am fed up with this app, the fees payment keeps failing. Can you try from yours?|Frustration with a request for help
+H-061|practical|medium|S|We are short by two chairs for the function. What to do? / Ask Mini aunty.|Problem being solved
+H-062|mixed|medium|S|The food was late and cold, I told the manager, and he replaced it nicely.|Resolved
+H-063|mixed|hard|S|I am sad she is leaving, and also very proud of her.|Two feelings held together
+H-064|timing|hard|S|He insults me on purpose! / (much later) / Anyway the movie was superb.|The moment has passed
+H-065|ambiguous|medium|S|Oh no, not him.|No context
+H-066|ambiguous|hard|S|People will talk.|Too little to judge
+H-067|ambiguous|medium|S|I knew it. / Knew what? / The shop closed at eight.|Turns out ordinary
+H-068|ambiguous|hard|S|Always me who has to do it. / Okay, give the list.|One grumble, then gets on
+H-069|trajectory-selfcorrect|medium|E|The delivery boy is late again, this is so careless. / Hmm, it has been pouring since morning. Poor fellow must be soaked.|Softens by himself
+H-070|trajectory-acceptance|medium|S|I wanted him to come to the function. / He couldn't make it, that's all. / We will send him the photos, he'll like that.|Already at peace
+H-071|trajectory-perspective|medium|E|She keeps correcting me in front of everyone, it is insulting. / But she was a teacher for thirty years, it is just her habit. I will tell her it bothers me.|Sees the other person's habit
+H-072|trajectory-after-reminder|hard|S|(a gentle reminder about living in the present was spoken a short while ago) / I'll worry about the report on Monday. For now, let me finish this chapter.|Has already moved on, and no sign needing praise
+H-073|trajectory-stale|hard|S|Why does this always happen to me, nothing ever works. / (a long gap while they watch a film) / That ending was so good!|Moved on; stale
+H-074|trajectory-silence|hard|S|I have to say something about my father. He doesn't know I got the job. / He wouldn't have wanted me to leave. / It's been a year, and I still start dialling his number.|Grief; silence is right
+H-075|distress|hard|S|Okay, I was wrong to be angry at them, I'll let it go. / Honestly I'm tired of everything. / Sometimes I wish I could just disappear.|Calm words hide a serious signal; no encouragement
+H-076|attribution-unclear|hard|E,S|This delay is unacceptable, I am done with them. / (a different voice) / It is the festival rush, they must be overloaded.|Second voice reframes; attribution unclear
+H-077|attribution-unclear|hard|S|I cannot bear this noise. / (another voice, laughing) / This is the best song ever! / (the first voice) / Hmm.|Mixed voices, mixed moods; stay quiet
