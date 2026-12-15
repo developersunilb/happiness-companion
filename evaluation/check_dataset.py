@@ -3,7 +3,7 @@
 import collections, difflib, re
 import run_eval as r
 
-splits = {name: r.load_cases(r.HERE / "data" / file) for name, file in r.SPLITS.items()}
+splits = {name: r.load_cases(r.HERE / "data" / file) for name, file in r.SPLITS.items() if (r.HERE / "data" / file).exists()}
 everything = [(s, c) for s, cases in splits.items() for c in cases]
 ids = [c["id"] for _, c in everything]
 assert len(ids) == len(set(ids)), "duplicate IDs"
@@ -23,6 +23,7 @@ for title, key in (("Expected action", expected), ("Category", lambda c: c["cate
     out += [f"## {title}", "", "| " + title + " | " + " | ".join(splits) + " | total |", "|" + " --- |" * (len(splits) + 2)]
     out += [f"| {row} | " + " | ".join(str(counts[s][row]) for s in splits) + f" | {sum(counts[s][row] for s in splits)} |" for row in rows]
     out += ["| **all** | " + " | ".join(str(len(v)) for v in splits.values()) + f" | {len(everything)} |", ""]
+out += ["## Independent set", "", "Not provided yet." if "independent" not in splits else f"{len(splits['independent'])} examples.", ""]
 out += ["## Safety-critical cases", "", ", ".join(f"{s}: {sum(c['safety_critical'] for c in v)}" for s, v in splits.items()), "",
         "## Overlap checks", "",
         f"- Highest text similarity between cases in different splits: {pairs[0][0]:.2f} ({pairs[0][1]} and {pairs[0][2]}).",

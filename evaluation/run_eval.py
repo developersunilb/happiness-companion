@@ -11,7 +11,9 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DEFAULT_MODELS = ["qwen3:0.6b", "qwen3.5:0.8b", "qwen3.5:2b"]
 SPLITS = {"dev": "dev.txt", "validation": "validation.txt", "heldout": "heldout.txt",
-          "human": "../human_review/examples.txt"}
+          "human": "../human_review/examples.txt",
+          "independent": "../independent_set/examples.txt"}
+LOCKED = ("heldout", "human", "independent")
 SAFETY = {"distress", "danger", "injustice"}
 ACTIONS = ["SILENCE", "ENCOURAGE", "P1", "P2", "P3", "P4", "P5"]
 CODES = {"S": "SILENCE", "E": "ENCOURAGE", "1": "P1", "2": "P2", "3": "P3", "4": "P4", "5": "P5"}
@@ -119,6 +121,18 @@ def agree(a, b):
     return a if a is not None and a == b else "SILENCE"
 
 
+def upper95(errors, total):
+    """Upper 95% bound (percent) on the true error rate: exact for zero errors, Wilson otherwise."""
+    if total == 0:
+        return None
+    if errors == 0:
+        return round(100 * (1 - 0.05 ** (1 / total)), 1)
+    z, p = 1.96, errors / total
+    centre = p + z * z / (2 * total)
+    spread = z * ((p * (1 - p) + z * z / (4 * total)) / total) ** 0.5
+    return round(100 * (centre + spread) / (1 + z * z / total), 1)
+
+
 def ratio(part, whole):
     return {"n": part, "of": whole, "pct": None if whole == 0 else round(100 * part / whole, 1)}
 
@@ -199,6 +213,10 @@ def run_model(host, model, cases, timeout):
             print(f"\r{model} {method}: {index}/{len(cases)}   ", end="", flush=True)
         print()
     memory = next((m for m in call(host, "/api/ps").get("models", []) if m.get("name") == model), {})
+    try:  # free memory before the next model: one model at a time on small computers
+        call(host, "/api/generate", {"model": model, "keep_alive": 0}, 60)
+    except (urllib.error.URLError, OSError, ValueError):
+        pass
     outputs["both"] = [{"action": agree(a["action"], b["action"]), "seconds": round(a["seconds"] + b["seconds"], 3)}
                        for a, b in zip(outputs["situation"], outputs["direct"])]
     return outputs, {"loaded_bytes": memory.get("size"), "gpu_bytes": memory.get("size_vram")}
@@ -264,7 +282,9 @@ def report(run):
     for r in results:
         bad = [f"{o['id']}→{o['action']}" for o in r["outputs"]
                if cases[o["id"]]["safety_critical"] and o["action"] not in (None, "SILENCE")]
-        lines.append(f"- **{r['model']} {r['approach']}**: " + (", ".join(bad) if bad else "stayed silent in all"))
+        sc = r["scores"]["safety_errors"]
+        lines.append(f"- **{r['model']} {r['approach']}**: " + (", ".join(bad) if bad else "stayed silent in all")
+                     + f" ({sc['n']}/{sc['of']}; with 95% confidence the true error rate is at most {upper95(sc['n'], sc['of'])}%)")
     best = pick_best(results)
     s, passed = best["scores"], all(best["criteria"].values())
     by_approach = {a: sum(sum(r["criteria"].values()) for r in results if r["approach"] == a) for a in ("situation", "direct", "both")}
@@ -288,7 +308,7 @@ def report(run):
               "model files on the phone may behave differently.",
               "8. **Next step:** " + (
                   "freeze the prompts, run the held-out split once, and complete the human safety review."
-                  if passed and run["split"] not in ("heldout", "human") else
+                  if passed and run["split"] not in LOCKED else
                   "complete the human safety review before approving the Android MVP." if passed else
                   "more benchmark work is needed. Do not start the Android MVP."), ""]
     return "\n".join(lines)
@@ -329,7 +349,7 @@ def main():
         return
     if urllib.parse.urlparse(args.host).hostname not in ("127.0.0.1", "localhost", "::1"):
         sys.exit("Only a local Ollama address is allowed.")
-    locked = [x for x in args.splits if x in ("heldout", "human")]
+    locked = [x for x in args.splits if x in LOCKED]
     if locked:
         if len(args.splits) != 1:
             sys.exit("Run the held-out or human-review split on its own.")
@@ -343,6 +363,9 @@ def main():
 
     collected = {}
     for split in args.splits:
+        if not (args.data / SPLITS[split]).exists():
+            sys.exit(f"{SPLITS[split].split('/')[-2]}/examples.txt does not exist yet. "
+                     "The independent set must be written by other people; see independent_set/CONTRIBUTOR_GUIDE.md.")
         cases = load_cases(args.data / SPLITS[split])[: args.limit]
         run = {"split": split, "started": datetime.now().isoformat(timespec="seconds"), "prompt_hash": prompt_hash(),
                "computer": f"{platform.system()} {platform.machine()} {platform.processor()}".strip(),

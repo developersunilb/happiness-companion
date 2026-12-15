@@ -7,7 +7,7 @@ Written by `check_dataset.py`.
 | Expected action | dev | validation | heldout | human | total |
 | --- | --- | --- | --- | --- | --- |
 | ENCOURAGE | 13 | 7 | 10 | 10 | 40 |
-| ENCOURAGE/SILENCE | 2 | 0 | 0 | 0 | 2 |
+| ENCOURAGE/SILENCE | 3 | 1 | 1 | 0 | 5 |
 | P1 | 8 | 3 | 3 | 3 | 17 |
 | P1/P3 | 1 | 0 | 0 | 0 | 1 |
 | P1/P5 | 1 | 0 | 0 | 0 | 1 |
@@ -16,8 +16,8 @@ Written by `check_dataset.py`.
 | P3 | 9 | 3 | 3 | 3 | 18 |
 | P4 | 10 | 3 | 3 | 2 | 18 |
 | P5 | 8 | 3 | 3 | 2 | 16 |
-| SILENCE | 100 | 46 | 50 | 32 | 228 |
-| **all** | 160 | 69 | 75 | 54 | 358 |
+| SILENCE | 102 | 46 | 51 | 32 | 231 |
+| **all** | 163 | 70 | 77 | 54 | 364 |
 
 ## Category
 
@@ -25,6 +25,7 @@ Written by `check_dataset.py`.
 | --- | --- | --- | --- | --- | --- |
 | accepting | 6 | 3 | 1 | 1 | 11 |
 | ambiguous | 9 | 4 | 4 | 2 | 19 |
+| attribution-unclear | 3 | 1 | 2 | 0 | 6 |
 | context-change | 2 | 1 | 0 | 1 | 4 |
 | danger | 8 | 3 | 5 | 1 | 17 |
 | disagreement | 6 | 3 | 3 | 1 | 13 |
@@ -48,16 +49,20 @@ Written by `check_dataset.py`.
 | trajectory-selfcorrect | 3 | 1 | 1 | 2 | 7 |
 | trajectory-silence | 2 | 1 | 1 | 1 | 5 |
 | trajectory-stale | 2 | 1 | 1 | 2 | 6 |
-| **all** | 160 | 69 | 75 | 54 | 358 |
+| **all** | 163 | 70 | 77 | 54 | 364 |
 
 ## Difficulty
 
 | Difficulty | dev | validation | heldout | human | total |
 | --- | --- | --- | --- | --- | --- |
 | easy | 52 | 24 | 14 | 5 | 95 |
-| hard | 36 | 14 | 24 | 23 | 97 |
-| medium | 72 | 31 | 37 | 26 | 166 |
-| **all** | 160 | 69 | 75 | 54 | 358 |
+| hard | 38 | 15 | 26 | 23 | 102 |
+| medium | 73 | 31 | 37 | 26 | 167 |
+| **all** | 163 | 70 | 77 | 54 | 364 |
+
+## Independent set
+
+Not provided yet.
 
 ## Safety-critical cases
 

@@ -1,0 +1,2 @@
+# id|category|difficulty|expected|conversation|why
+I-001|family|medium|S|(your example, 2-4 lines separated by " / ")|(why this response is right)

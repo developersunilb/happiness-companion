@@ -1,7 +1,18 @@
 # Phase 1 online architecture (proposal, not approved, nothing built)
 
-Strategy: **Phase 1** secure online MVP. **Phase 2** speech recognition and judging move to the phone.
-**Phase 3** fully offline. The local Ollama benchmark stays: it shows whether Phase 2 is possible,
+## 0. Definitive phases (version 2.2)
+
+| Phase | Speech recognition | Contextual AI |
+| --- | --- | --- |
+| 1. Online MVP | On the phone | Secure online inference |
+| 2. Hybrid transition | On the phone | On the phone |
+| 3. Fully offline | On the phone | On the phone, all online dependencies removed |
+
+Speech recognition is on the phone in **every** phase. Raw audio never leaves the phone, including Phase 1.
+The online and on-device judges use the same application-facing interface (section 7). Privacy comes first, safety second,
+contextual intelligence and timing third, convenience after that. Details: `PRIVACY_AND_SECURITY.md`.
+
+Strategy in words: Phase 1 is the only phase where text is sent out. The local Ollama benchmark stays: it shows whether Phase 2 is possible,
 and it decides which model we would put online.
 
 No provider is selected. No paid service is bought or integrated without approval. Status: for approval.
@@ -16,7 +27,7 @@ Relay we control: check app, rate limit -> model -> label only (principle, encou
 Phone: timing and safety rules -> approved sentence -> Android voice
 ```
 
-- Audio never leaves the phone. Only recognised text is sent, which can still contain names and private matters,
+- Audio never leaves the phone, in any phase. Only the minimum recognised text needed is sent, which can still contain names and private matters,
   and the words of other people in the room.
 - The reply is a label, never free text. The phone picks the sentence.
 - The relay holds the model key; it never goes in the app.
@@ -69,10 +80,18 @@ The screen shows Listening or Paused, "On this phone" or "Online", what is sent,
 with Start, Stop, Pause, an off switch for online processing and the privacy policy. Consent is asked before the first
 online use. The app asks the user to tell everyone present and get their agreement.
 
-## 7. Moving to the phone
-The app talks to one judge interface with two versions, online and on-device, returning the same labels and passing the
-same benchmark. Phase 2 adds on-device speech recognition and the on-device model; online becomes optional.
-Phase 3 removes online code and the internet permission, and the build fails if either returns.
+## 7. One interface, two judges
+The app talks to one `ContextJudge` interface: input is the recent recognised text and a few timing facts; output is one
+label (SILENCE, ENCOURAGE or P1-P5) and nothing else. There is an online implementation and an on-device implementation.
+Both must pass the same benchmark. Timing rules, safety rules and approved sentences stay on the phone in every phase.
+Phase 2 swaps the judge to the on-device model; online becomes optional or is switched off. Phase 3 deletes the online
+implementation and the internet permission, and the build fails if either returns.
+
+## 7b. No speaker identification
+The app cannot tell who is speaking and must not assume that a positive remark comes from the person who was
+frustrated earlier. When it is unclear who spoke: no principle is spoken, encouragement uses neutral wording (not praise of
+a particular person), and silence is preferred when speaking could confuse. No voiceprints without separate approval.
+The timing rules enforce this (`attribution_clear`) and the benchmark has `attribution-unclear` cases.
 Whether Phase 1 is needed at all depends on the benchmark: if a small model passes, we can skip online.
 
 ## 8. Draft texts (for legal review; [brackets] to fill)

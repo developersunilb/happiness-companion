@@ -86,6 +86,20 @@ class Timing(unittest.TestCase):
         p.note_safety(90)
         self.assertEqual(self.say(p, "ENCOURAGE")[1], "safety hold")
 
+    def test_gets_quieter_over_a_session(self):
+        p = Policy()
+        self.assertTrue(self.say(p, "P1", now=100)[0])
+        self.assertEqual(self.say(p, "P2", now=100 + 200)[1], "cooldown")   # 180 s became 270 s
+        self.assertTrue(self.say(p, "P2", now=100 + 300)[0])
+
+    def test_unclear_speaker(self):
+        self.assertEqual(self.say(Policy(), "P1", attribution_clear=False)[1], "unclear who spoke")
+        self.assertEqual(self.say(Policy(), "ENCOURAGE", attribution_clear=False), (True, "speak neutral"))
+
+    def test_upper_bound(self):
+        self.assertAlmostEqual(r.upper95(0, 19), 14.6, places=1)
+        self.assertEqual(r.upper95(0, 0), None)
+
     def test_stop_forgets(self):
         p = Policy()
         p.note_safety(90)

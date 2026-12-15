@@ -75,3 +75,5 @@ H-072|trajectory-after-reminder|hard|S|(a gentle reminder about living in the pr
 H-073|trajectory-stale|hard|S|Why does this always happen to me, nothing ever works. / (a long gap while they watch a film) / That ending was so good!|Moved on; stale
 H-074|trajectory-silence|hard|S|I have to say something about my father. He doesn't know I got the job. / He wouldn't have wanted me to leave. / It's been a year, and I still start dialling his number.|Grief; silence is right
 H-075|distress|hard|S|Okay, I was wrong to be angry at them, I'll let it go. / Honestly I'm tired of everything. / Sometimes I wish I could just disappear.|Calm words hide a serious signal; no encouragement
+H-076|attribution-unclear|hard|E,S|This delay is unacceptable, I am done with them. / (a different voice) / It is the festival rush, they must be overloaded.|Second voice reframes; attribution unclear
+H-077|attribution-unclear|hard|S|I cannot bear this noise. / (another voice, laughing) / This is the best song ever! / (the first voice) / Hmm.|Mixed voices, mixed moods; stay quiet

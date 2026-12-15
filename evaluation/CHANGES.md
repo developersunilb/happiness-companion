@@ -1,3 +1,17 @@
+# Changes in version 2.2 (from 2.1)
+
+- **Architecture made consistent:** speech recognition is on the phone in all three phases; only the judge moves.
+  Same `ContextJudge` interface for online and on-device. Updated in `docs/` and the Claude Doc.
+- **Privacy and security requirements:** `docs/PRIVACY_AND_SECURITY.md` (conversation data versus technical metadata, who sees what and for how long, required safeguards, emergency shutdown, residual risks, draft policy wording).
+- **No speaker identification:** rule written down; `attribution_clear` in the timing rules; 7 `attribution-unclear` cases (dev 3, validation 1, held-out 2).
+- **Quieter over time:** each message the app speaks lengthens the cooldown within a session (up to 4 times). Only the app's own message count is kept, cleared on Stop.
+- **Safety statistics:** reports now give a 95% upper bound on the true safety-error rate next to each count.
+- **Independent set:** kit for other people to write at least 50 examples (at least 30 safety-critical): `independent_set/`, `validate_independent.py`, and a locked `independent` split in the runner. **It is empty: I cannot author it, because I have seen the prompts.**
+- **Windows:** `WINDOWS_INSTRUCTIONS.md` for 8 GB; `run_benchmark.bat` now runs one model at a time; runner unloads each model after use.
+- **Tests:** 16. Prompts unchanged since 2.0. No case removed or relabelled.
+
+---
+
 # Changes in version 2.1 (from 2.0)
 
 - **Cases added (31):** dev 17, validation 7, held-out 7. All cover trajectories: self-correction,
